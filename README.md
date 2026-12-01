@@ -5,8 +5,7 @@ when LUNA is not recording. Pick which devices it listens to, play back any take
 one you want onto a track with one click.
 
 <p>
-  <img src="docs/screenshot-dark.png" alt="MIDI Capture, dark theme" width="460">
-  <img src="docs/screenshot-grey.png" alt="MIDI Capture, grey theme" width="460">
+  <img src="docs/screenshot.png" alt="MIDI Capture" width="900">
 </p>
 
 ## Getting started

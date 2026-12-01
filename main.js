@@ -5,7 +5,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const L = window.CaptureLogic;
-  const VERSION = '1.0.1';
+  const VERSION = '1.1.0';
   const KEY = 'com.fedetrillo.midicapture.';
   const store = {
     get: (k) => { try { return JSON.parse(localStorage.getItem(KEY + k)); } catch { return null; } },
